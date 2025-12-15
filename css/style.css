@@ -10,14 +10,30 @@
     box-sizing: border-box;
 }
 
+
 :root {
-    --color-background: #FFFFFF;
-    --color-text: #333333;
-    --color-text-light: #666666;
-    --color-accent: #8B7355;
-    --color-border: #E5E5E5;
-    --font-serif: 'Playfair Display', Georgia, serif;
-    --font-sans: 'Lato', 'Segoe UI', sans-serif;
+    /* Hintergrund: Warmes Off-White/Creme (wie grundierte Leinwand) */
+    --color-background: #F8F5EE; 
+
+    /* Text: Dunkles, weiches Anthrazit für gute Lesbarkeit */
+    --color-text: #3D3A37; 
+
+    /* Leichter Text: Ein Mittelton, der sich besser in den Hintergrund einfügt */
+    --color-text-light: #7A746E; 
+
+    /* Akzent: Gedämpftes, warmes Taupe/Lehm (inspiriert von traditionellen Pigmenten) */
+    --color-accent: #A68A6B; 
+    
+    /* Rahmen/Trennung: Sehr helles, warmes Grau */
+    --color-border: #E0DDD6; 
+
+    /* Serifen-Schrift: Playfair Display ist sehr gut für Überschriften! */
+    --font-serif: 'Playfair Display', Georgia, serif; 
+    
+    /* Sans-Serif-Schrift: 'Lato' ist modern, aber vielleicht 'Lora' oder 'Merriweather' als Alternative, 
+       falls Sie einen etwas klassischeren Body-Text-Look wünschen. */
+    --font-sans: 'Lato', 'Segoe UI', sans-serif; 
+
     --spacing-unit: 1rem;
     --max-width: 1400px;
 }

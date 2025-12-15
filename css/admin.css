@@ -23,7 +23,8 @@ body {
     align-items: center;
     justify-content: center;
     min-height: 100vh;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    /* Hintergrund: Ersetze den blauen Verlauf durch einen warmen, erdigen Verlauf (Taupe/Siena) */
+    background: linear-gradient(135deg, #A68A6B 0%, #8B6E52 100%); 
 }
 
 .login-container {
@@ -36,6 +37,7 @@ body {
     background: white;
     padding: 40px;
     border-radius: 8px;
+    /* Box-Shadow beibehalten */
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
 }
 
@@ -60,7 +62,8 @@ body {
 }
 
 .login-footer a {
-    color: #667eea;
+    /* Akzentfarbe für Links im Footer */
+    color: #A68A6B; 
     text-decoration: none;
 }
 
@@ -147,12 +150,14 @@ body {
 }
 
 .btn-primary {
-    background-color: #667eea;
+    /* Primär-Button: Ersetze Blau durch die warme Akzentfarbe (Taupe/Ocker) */
+    background-color: #A68A6B; 
     color: white;
 }
 
 .btn-primary:hover {
-    background-color: #5568d3;
+    /* Hover: Etwas dunklerer/tieferer Braunton */
+    background-color: #8B6E52; 
 }
 
 .btn-secondary {
@@ -214,7 +219,7 @@ body {
 .form-group textarea:focus,
 .form-group select:focus {
     outline: none;
-    border-color: #667eea;
+    border-color: #A68A6B;
 }
 
 .form-group small {
