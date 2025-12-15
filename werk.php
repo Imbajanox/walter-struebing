@@ -11,14 +11,14 @@ $werkModel = new Werk();
 $werk_id = $_GET['id'] ?? null;
 
 if (!$werk_id) {
-    header('Location: galerie.php');
+    header('Location: galerie');
     exit;
 }
 
 $werk = $werkModel->getById($werk_id);
 
 if (!$werk || !$werk['ist_veroeffentlicht']) {
-    header('Location: galerie.php');
+    header('Location: galerie');
     exit;
 }
 
@@ -68,7 +68,7 @@ include 'includes/header.php';
                 <?php endif; ?>
                 
                 <div style="margin-top: 2rem;">
-                    <a href="galerie.php" class="btn">← Zurück zur Galerie</a>
+                    <a href="galerie" class="btn">← Zurück zur Galerie</a>
                 </div>
             </div>
         </div>

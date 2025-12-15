@@ -29,10 +29,10 @@ include 'includes/header.php';
         
         <?php if (!empty($techniken) && count($techniken) > 1): ?>
             <div style="text-align: center; margin-bottom: 3rem;">
-                <a href="galerie.php" class="btn <?php echo !$technik_filter ? 'active' : ''; ?>" 
+                <a href="galerie" class="btn <?php echo !$technik_filter ? 'active' : ''; ?>" 
                    style="margin: 0 0.5rem 0.5rem 0;">Alle</a>
                 <?php foreach ($techniken as $t): ?>
-                    <a href="galerie.php?technik=<?php echo urlencode($t['technik']); ?>" 
+                    <a href="galerie?technik=<?php echo urlencode($t['technik']); ?>" 
                        class="btn <?php echo $technik_filter === $t['technik'] ? 'active' : ''; ?>"
                        style="margin: 0 0.5rem 0.5rem 0;">
                         <?php echo htmlspecialchars($t['technik']); ?>
@@ -47,7 +47,7 @@ include 'includes/header.php';
             <div class="gallery-grid">
                 <?php foreach ($werke as $werk): ?>
                     <div class="gallery-item" data-werk-id="<?php echo $werk['id']; ?>">
-                        <a href="werk.php?id=<?php echo $werk['id']; ?>" class="gallery-item-link">
+                        <a href="werk/<?php echo $werk['id']; ?>" class="gallery-item-link">
                             <?php if (!empty($werk['thumbnail_dateiname'])): ?>
                                 <img 
                                     src="uploads/thumbnails/<?php echo htmlspecialchars($werk['thumbnail_dateiname']); ?>" 

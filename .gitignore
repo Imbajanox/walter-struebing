@@ -3,6 +3,9 @@
 # Konfigurationsdatei mit sensiblen Daten
 config/config.php
 
+# .htaccess wird lokal anders konfiguriert als auf Production
+# .htaccess
+
 # Hochgeladene Dateien
 uploads/*
 !uploads/.gitkeep

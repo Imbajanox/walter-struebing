@@ -23,7 +23,10 @@ document.addEventListener('DOMContentLoaded', function() {
                 
                 // Bild-URL vom Thumbnail zum Original ändern
                 const thumbnailSrc = img.src;
-                const originalSrc = thumbnailSrc.replace('/thumbnails/', '/');
+                // Entferne '/thumbnails/' und das 'thumb_' Präfix aus dem Dateinamen
+                const originalSrc = thumbnailSrc
+                    .replace('/thumbnails/', '/')
+                    .replace('/thumb_', '/');
                 
                 // Titel und Meta-Daten
                 const titleElement = item.querySelector('.gallery-item-title');

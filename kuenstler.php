@@ -62,7 +62,7 @@ include 'includes/header.php';
                 </p>
                 
                 <div style="text-align: center; margin-top: 3rem;">
-                    <a href="galerie.php" class="btn">Werke ansehen</a>
+                    <a href="galerie" class="btn">Werke ansehen</a>
                 </div>
             </div>
         </article>

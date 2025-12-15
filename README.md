@@ -60,6 +60,22 @@ Nach der Installation können Sie sich mit folgenden Zugangsdaten anmelden:
 
 ⚠️ **Wichtig:** Ändern Sie das Passwort nach dem ersten Login!
 
+### 5. Saubere URLs (Clean URLs)
+
+Das Projekt verwendet `.htaccess` für saubere URLs ohne `.php`-Endungen:
+
+- **Lokal (WAMP):** Verwenden Sie die `.htaccess` (bereits konfiguriert für `/walter-strübing/`)
+- **Live-Server:** Kopieren Sie `.htaccess.production` zu `.htaccess` auf dem Server
+
+**URLs:**
+- `http://localhost/walter-strübing/` → Startseite
+- `http://localhost/walter-strübing/galerie` → Galerie
+- `http://localhost/walter-strübing/werk/1` → Werk mit ID 1
+- `http://localhost/walter-strübing/kuenstler` → Künstler-Seite
+- `http://localhost/walter-strübing/kontakt` → Kontakt
+
+**Wichtig:** Stellen Sie sicher, dass `mod_rewrite` in Apache aktiviert ist.
+
 ## Projektstruktur
 
 ```
@@ -147,11 +163,16 @@ Das Design folgt dem "Stille Rahmen"-Konzept:
 Für den Live-Gang:
 
 1. Code auf den Webserver hochladen (FTP/SFTP)
-2. Datenbank auf Live-Server importieren
-3. `config/config.php` mit Live-Zugangsdaten anpassen
-4. URL in der Konfiguration aktualisieren
-5. .htaccess für saubere URLs konfigurieren (optional)
+2. **`.htaccess` aktualisieren:**
+   ```bash
+   cp .htaccess.production .htaccess
+   ```
+   Dies ändert `RewriteBase` von `/walter-strübing/` zu `/`
+3. Datenbank auf Live-Server importieren
+4. `config/config.php` mit Live-Zugangsdaten anpassen
+5. URL in der Konfiguration aktualisieren
 6. SSL-Zertifikat einrichten (empfohlen)
+7. `mod_rewrite` aktivieren (falls nicht aktiv)
 
 ## Support & Wartung
 

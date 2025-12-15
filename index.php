@@ -32,7 +32,7 @@ include 'includes/header.php';
             <div class="gallery-grid">
                 <?php foreach ($neueste_werke as $werk): ?>
                     <div class="gallery-item">
-                        <a href="werk.php?id=<?php echo $werk['id']; ?>" class="gallery-item-link">
+                        <a href="werk/<?php echo $werk['id']; ?>" class="gallery-item-link">
                             <?php if (!empty($werk['thumbnail_dateiname'])): ?>
                                 <img 
                                     src="uploads/thumbnails/<?php echo htmlspecialchars($werk['thumbnail_dateiname']); ?>" 
@@ -52,7 +52,7 @@ include 'includes/header.php';
             </div>
             
             <div style="text-align: center; margin-top: 3rem;">
-                <a href="galerie.php" class="btn">Alle Werke ansehen</a>
+                <a href="galerie" class="btn">Alle Werke ansehen</a>
             </div>
         <?php endif; ?>
     </section>

@@ -25,15 +25,15 @@ $config = require __DIR__ . '/../config/config.php';
     <header class="site-header">
         <div class="header-container">
             <div class="site-title">
-                <a href="index.php">Walter Strübing</a>
+                <a href="./">Walter Strübing</a>
             </div>
             
             <nav class="main-nav">
                 <ul>
-                    <li><a href="index.php" class="<?php echo $currentPage === 'index.php' ? 'active' : ''; ?>">Home</a></li>
-                    <li><a href="galerie.php" class="<?php echo $currentPage === 'galerie.php' ? 'active' : ''; ?>">Galerie</a></li>
-                    <li><a href="kuenstler.php" class="<?php echo $currentPage === 'kuenstler.php' ? 'active' : ''; ?>">Künstler</a></li>
-                    <li><a href="kontakt.php" class="<?php echo $currentPage === 'kontakt.php' ? 'active' : ''; ?>">Kontakt</a></li>
+                    <li><a href="./" class="<?php echo $currentPage === 'index.php' ? 'active' : ''; ?>">Home</a></li>
+                    <li><a href="galerie" class="<?php echo $currentPage === 'galerie.php' ? 'active' : ''; ?>">Galerie</a></li>
+                    <li><a href="kuenstler" class="<?php echo $currentPage === 'kuenstler.php' ? 'active' : ''; ?>">Künstler</a></li>
+                    <li><a href="kontakt" class="<?php echo $currentPage === 'kontakt.php' ? 'active' : ''; ?>">Kontakt</a></li>
                 </ul>
             </nav>
         </div>

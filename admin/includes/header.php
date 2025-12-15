@@ -13,7 +13,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
         
         <nav class="admin-nav">
             <a href="index.php" class="<?php echo $currentPage === 'index.php' ? 'active' : ''; ?>">Werke</a>
-            <a href="../index.php" target="_blank">Galerie ansehen</a>
+            <a href="../" target="_blank">Galerie ansehen</a>
         </nav>
         
         <div class="user-menu">

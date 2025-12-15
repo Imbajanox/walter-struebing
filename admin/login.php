@@ -77,7 +77,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </form>
             
             <p class="login-footer">
-                <a href="../index.php">← Zurück zur Galerie</a>
+                <a href="../">← Zurück zur Galerie</a>
             </p>
         </div>
     </div>
