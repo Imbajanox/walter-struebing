@@ -1,0 +1,42 @@
+# Git Ignore File für Walter Strübing Galerie
+
+# Konfigurationsdatei mit sensiblen Daten
+config/config.php
+
+# Hochgeladene Dateien
+uploads/*
+!uploads/.gitkeep
+
+uploads/thumbnails/*
+!uploads/thumbnails/.gitkeep
+
+# PHP
+*.log
+*.cache
+
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Backup-Dateien
+*.bak
+*.swp
+*~
+
+# Temporäre Dateien
+tmp/
+temp/
+cache/
