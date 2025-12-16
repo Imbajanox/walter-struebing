@@ -22,7 +22,7 @@ $success = false;
 if ($isEdit) {
     $werk = $werkModel->getById($_GET['id']);
     if (!$werk) {
-        header('Location: index.php');
+        header('Location: ./index.php');
         exit;
     }
 }

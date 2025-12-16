@@ -18,5 +18,5 @@ if (!isset($_GET['id'])) {
 $werkModel = new Werk();
 $werkModel->delete($_GET['id']);
 
-header('Location: index.php?success=deleted');
+header('Location: ./index.php?success=deleted');
 exit;

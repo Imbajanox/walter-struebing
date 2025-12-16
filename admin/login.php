@@ -10,7 +10,7 @@ $auth = new Auth();
 
 // Wenn bereits eingeloggt, weiterleiten
 if ($auth->isLoggedIn()) {
-    header('Location: index.php');
+    header('Location: ./index.php');
     exit;
 }
 

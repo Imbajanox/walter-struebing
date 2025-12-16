@@ -11,14 +11,14 @@ $werkModel = new Werk();
 $werk_id = $_GET['id'] ?? null;
 
 if (!$werk_id) {
-    header('Location: galerie');
+    header('Location: ' . base_url('galerie'));
     exit;
 }
 
 $werk = $werkModel->getById($werk_id);
 
 if (!$werk || !$werk['ist_veroeffentlicht']) {
-    header('Location: galerie');
+    header('Location: ' . base_url('galerie'));
     exit;
 }
 

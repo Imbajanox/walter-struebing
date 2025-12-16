@@ -111,3 +111,13 @@ class Database {
         return $this->connection->lastInsertId();
     }
 }
+
+/**
+ * Hilfsfunktion für die Basis-URL
+ */
+function base_url($path = '') {
+    $config = require __DIR__ . '/config.php';
+    $base = rtrim($config['app']['base_path'], '/');
+    $path = ltrim($path, '/');
+    return $base . ($path ? '/' . $path : '');
+}

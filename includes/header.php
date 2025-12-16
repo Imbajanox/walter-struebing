@@ -19,21 +19,21 @@ $config = require __DIR__ . '/../config/config.php';
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="<?php echo base_url('css/style.css'); ?>">
 </head>
 <body>
     <header class="site-header">
         <div class="header-container">
             <div class="site-title">
-                <a href="./">Walter Strübing</a>
+                <a href="<?php echo base_url(); ?>">Walter Strübing</a>
             </div>
             
             <nav class="main-nav">
                 <ul>
-                    <li><a href="./" class="<?php echo $currentPage === 'index.php' ? 'active' : ''; ?>">Home</a></li>
-                    <li><a href="galerie" class="<?php echo $currentPage === 'galerie.php' ? 'active' : ''; ?>">Galerie</a></li>
-                    <li><a href="kuenstler" class="<?php echo $currentPage === 'kuenstler.php' ? 'active' : ''; ?>">Künstler</a></li>
-                    <li><a href="kontakt" class="<?php echo $currentPage === 'kontakt.php' ? 'active' : ''; ?>">Kontakt</a></li>
+                    <li><a href="<?php echo base_url(); ?>" class="<?php echo $currentPage === 'index.php' ? 'active' : ''; ?>">Home</a></li>
+                    <li><a href="<?php echo base_url('galerie'); ?>" class="<?php echo $currentPage === 'galerie.php' ? 'active' : ''; ?>">Galerie</a></li>
+                    <li><a href="<?php echo base_url('kuenstler'); ?>" class="<?php echo $currentPage === 'kuenstler.php' ? 'active' : ''; ?>">Künstler</a></li>
+                    <li><a href="<?php echo base_url('kontakt'); ?>" class="<?php echo $currentPage === 'kontakt.php' ? 'active' : ''; ?>">Kontakt</a></li>
                 </ul>
             </nav>
         </div>
